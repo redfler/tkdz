@@ -1,0 +1,10 @@
+conda create -n tk python=3.6
+
+conda env list
+
+conda env remove -n ame
+
+conda activate tk
+conda deactivate
+
+pip install pygame==2.3.0
